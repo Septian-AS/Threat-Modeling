@@ -6932,7 +6932,7 @@
           },
           {
             "position": {
-              "x": 260,
+              "x": 270,
               "y": 370
             },
             "size": {
@@ -6940,6 +6940,9 @@
               "height": 60
             },
             "attrs": {
+              "text": {
+                "text": "aku"
+              },
               "body": {
                 "stroke": "#333333",
                 "strokeWidth": 1.5,
@@ -7034,7 +7037,7 @@
             "zIndex": 4,
             "data": {
               "type": "tm.Actor",
-              "name": "Actor",
+              "name": "aku",
               "description": "",
               "isTrustBoundary": false,
               "outOfScope": false,
