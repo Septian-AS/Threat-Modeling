@@ -1,7 +1,7 @@
 {
   "version": "2.6.2",
   "summary": {
-    "title": "NusaMart_DFD Level 1 & Level 2_STRIDE Threat Model",
+    "title": "NusaMart - STRIDE Threat Model",
     "owner": "Evaluasi Studi Kasus NusaMart",
     "description": "Threat model NusaMart berdasarkan studi kasus. Berisi DFD Level 1, DFD Level 2 Checkout & Pembayaran, DFD Level 2 Katalog & Administrasi, serta ancaman STRIDE. Risiko dinilai dengan rubrik tugas L x I skala 1-3. Kondisi yang belum diverifikasi tidak dianggap sebagai kerentanan terbukti. Revisi: DFD Level 1 dan DFD Level 2 Checkout disesuaikan pada pembagian trust zone dan penempatan data store/layanan eksternal; DFD Level 2 Katalog dan Administrasi dipertahankan sebagai diagram tambahan.",
     "id": "05f9c248-1dc9-4db4-a2d8-db0e1d5f065f"
