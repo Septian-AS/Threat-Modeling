@@ -6675,6 +6675,34 @@
         "version": "2.6.2",
         "cells": [
           {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": -1,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "Trust Boundary",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "Trust Boundary"
+            ],
+            "id": "a2ad6145-822f-443c-9dd9-1e1dd6cad217",
+            "source": {
+              "x": 160,
+              "y": 260
+            },
+            "target": {
+              "x": 260,
+              "y": 360
+            }
+          },
+          {
             "position": {
               "x": -60,
               "y": 270
